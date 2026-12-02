@@ -25,7 +25,7 @@ for tsv in turing_tsv:
 import ast, os, gc, time, random
 from llama_cpp import Llama
 
-os.environ["HF_TOKEN"] = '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'
+os.environ["HF_TOKEN"] = '' # enter your hugging face token.
 responses = justifications
 
 # Fixed shuffle so every model sees the same chunks and no chunk is biased
